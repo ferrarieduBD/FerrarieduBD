@@ -1,0 +1,6 @@
+{
+  "name": "AI Academy",
+  "description": "An interactive educational app for AI literacy featuring bite-sized lessons, a visual prompt builder sandbox, ethics scenarios, and daily quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
